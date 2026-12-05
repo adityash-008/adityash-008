@@ -38,7 +38,7 @@
 
 > Turning ideas into real-world software systems.
 
-### 🔄 [ChangeFlow](https://github.com/adityash-008/ChangeFlow)
+### 🔄 ChangeFlow
 
 **Event-driven Change Data Capture system**
 
@@ -69,6 +69,7 @@ A full-stack networking platform designed to help developers discover, connect a
 - Connection request management and user discovery.
 - Real-time messaging, unread message tracking and online presence using Socket.IO.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-238636?style=for-the-badge&logo=render&logoColor=white)](https://linksphere-frontend-by5g.onrender.com/)
 [![Frontend](https://img.shields.io/badge/Frontend-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adityash-008/LinkSphere-Frontend)
 [![Backend](https://img.shields.io/badge/Backend-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adityash-008/LinkSphere-Backend)
 
