@@ -64,3 +64,35 @@ A secure platform for verifying professional experience through Google OAuth, JW
 
 ---
 
+<!-- ==================== TECH STACK ==================== -->
+
+## 🛠 Tech Arsenal
+
+> Technologies I use to build, scale and ship software.
+
+### 💻 Programming Languages
+
+[![Languages](https://skillicons.dev/icons?i=cpp,python,js&theme=dark)](https://skillicons.dev)
+
+### 🎨 Frontend Development
+
+[![Frontend](https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark)](https://skillicons.dev)
+
+### ⚙️ Backend Development
+
+[![Backend](https://skillicons.dev/icons?i=nodejs,express&theme=dark)](https://skillicons.dev)
+
+### 🗄️ Databases
+
+[![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark)](https://skillicons.dev)
+
+### 🚀 Infrastructure & Event Streaming
+
+[![Infrastructure](https://skillicons.dev/icons?i=docker,kafka&theme=dark)](https://skillicons.dev)
+
+### 🔧 Developer Tools
+
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark)](https://skillicons.dev)
+
+---
+
