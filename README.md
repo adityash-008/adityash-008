@@ -16,3 +16,51 @@
 </p>
 
 </div>
+
+
+<!-- ==================== PROJECTS ==================== -->
+
+## ⚡ Engineering Workbench
+
+> Turning ideas into real-world software systems.
+
+### 🔄 ChangeFlow
+**Event-driven Change Data Capture system**
+
+Real-time database synchronization using event-driven architecture, with retry mechanisms and dead-letter queues for reliable event processing.
+
+![Kafka](https://img.shields.io/badge/Kafka-241B38?style=flat-square&logo=apachekafka&logoColor=C4B5FD)
+![Debezium](https://img.shields.io/badge/Debezium-241B38?style=flat-square&logoColor=C4B5FD)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-241B38?style=flat-square&logo=postgresql&logoColor=C4B5FD)
+![MongoDB](https://img.shields.io/badge/MongoDB-241B38?style=flat-square&logo=mongodb&logoColor=C4B5FD)
+![Docker](https://img.shields.io/badge/Docker-241B38?style=flat-square&logo=docker&logoColor=C4B5FD)
+![Node.js](https://img.shields.io/badge/Node.js-241B38?style=flat-square&logo=nodedotjs&logoColor=C4B5FD)
+
+---
+
+### 🌐 LinkSphere
+**Real-time developer networking platform**
+
+A full-stack networking platform featuring connection management, real-time messaging, unread message tracking and online presence.
+
+![React](https://img.shields.io/badge/React-241B38?style=flat-square&logo=react&logoColor=C4B5FD)
+![Node.js](https://img.shields.io/badge/Node.js-241B38?style=flat-square&logo=nodedotjs&logoColor=C4B5FD)
+![Express](https://img.shields.io/badge/Express-241B38?style=flat-square&logo=express&logoColor=C4B5FD)
+![MongoDB](https://img.shields.io/badge/MongoDB-241B38?style=flat-square&logo=mongodb&logoColor=C4B5FD)
+![Socket.io](https://img.shields.io/badge/Socket.io-241B38?style=flat-square&logo=socketdotio&logoColor=C4B5FD)
+
+---
+
+### 🛡️ Stamped
+**Work experience verification platform**
+
+A secure platform for verifying professional experience through Google OAuth, JWT authentication and UUID-based manager verification links.
+
+![React](https://img.shields.io/badge/React-241B38?style=flat-square&logo=react&logoColor=C4B5FD)
+![Node.js](https://img.shields.io/badge/Node.js-241B38?style=flat-square&logo=nodedotjs&logoColor=C4B5FD)
+![MongoDB](https://img.shields.io/badge/MongoDB-241B38?style=flat-square&logo=mongodb&logoColor=C4B5FD)
+![OAuth](https://img.shields.io/badge/OAuth_2.0-241B38?style=flat-square&logo=google&logoColor=C4B5FD)
+![JWT](https://img.shields.io/badge/JWT-241B38?style=flat-square&logo=jsonwebtokens&logoColor=C4B5FD)
+
+---
+
