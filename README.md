@@ -11,11 +11,26 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Backend+Developer;Full+Stack+Developer;Building+Scalable+Systems;Always+Learning.+Always+Building." alt="Typing SVG" />
 </a>
 
+
 <p>
   Building scalable systems and solving real-world problems.
 </p>
 
+<!-- ==================== SOCIAL LINKS ==================== -->
+
+<a href="https://www.linkedin.com/in/aditya-sharma-27135b329/">
+  <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://github.com/adityash-008">
+  <img src="https://img.shields.io/badge/GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=adityash-008&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
+
 </div>
+
 
 
 <!-- ==================== PROJECTS ==================== -->
