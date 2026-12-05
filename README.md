@@ -96,3 +96,17 @@ A secure platform for verifying professional experience through Google OAuth, JW
 
 ---
 
+<!-- ==================== CONTRIBUTIONS ==================== -->
+
+## 📊 Contribution Landscape
+
+> Visualizing my journey, one commit at a time.
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph" />
+
+</div>
+
+---
+
