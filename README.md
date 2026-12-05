@@ -3,14 +3,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:241044,100:8B5CF6&height=220&section=header&text=Aditya%20Sharma&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Engineering%20Command%20Center&descAlignY=55&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:241044,100:8B5CF6&height=220&section=header&text=Aditya%20Sharma&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Engineering%20Command%20Center&descAlignY=55&descSize=18" alt="Header" />
 
 <!-- ==================== TYPING ANIMATION ==================== -->
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Backend+Developer;Full+Stack+Developer;Building+Scalable+Systems;Always+Learning.+Always+Building." alt="Typing SVG" />
 </a>
-
 
 <p>
   Building scalable systems and solving real-world problems.
@@ -31,7 +30,7 @@
 
 </div>
 
-
+---
 
 <!-- ==================== PROJECTS ==================== -->
 
@@ -39,13 +38,20 @@
 
 > Turning ideas into real-world software systems.
 
-### 🔄 ChangeFlow
+### 🔄 [ChangeFlow](https://github.com/adityash-008/ChangeFlow)
+
 **Event-driven Change Data Capture system**
 
-Real-time database synchronization using event-driven architecture, with retry mechanisms and dead-letter queues for reliable event processing.
+A fault-tolerant CDC and database synchronization engine using PostgreSQL, Debezium, Apache Kafka, Node.js and MongoDB.
+
+- Real-time database synchronization through event-driven architecture.
+- Retry mechanisms and dead-letter queues for reliable event processing.
+- Containerized infrastructure using Docker.
+
+[![Source Code](https://img.shields.io/badge/Source_Code-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adityash-008/ChangeFlow)
 
 ![Kafka](https://img.shields.io/badge/Kafka-241B38?style=flat-square&logo=apachekafka&logoColor=C4B5FD)
-![Debezium](https://img.shields.io/badge/Debezium-241B38?style=flat-square&logoColor=C4B5FD)
+![Debezium](https://img.shields.io/badge/Debezium-241B38?style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-241B38?style=flat-square&logo=postgresql&logoColor=C4B5FD)
 ![MongoDB](https://img.shields.io/badge/MongoDB-241B38?style=flat-square&logo=mongodb&logoColor=C4B5FD)
 ![Docker](https://img.shields.io/badge/Docker-241B38?style=flat-square&logo=docker&logoColor=C4B5FD)
@@ -54,25 +60,40 @@ Real-time database synchronization using event-driven architecture, with retry m
 ---
 
 ### 🌐 LinkSphere
+
 **Real-time developer networking platform**
 
-A full-stack networking platform featuring connection management, real-time messaging, unread message tracking and online presence.
+A full-stack networking platform designed to help developers discover, connect and communicate with each other.
+
+- Secure authentication and protected REST APIs.
+- Connection request management and user discovery.
+- Real-time messaging, unread message tracking and online presence using Socket.IO.
+
+[![Frontend](https://img.shields.io/badge/Frontend-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adityash-008/LinkSphere-Frontend)
+[![Backend](https://img.shields.io/badge/Backend-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adityash-008/LinkSphere-Backend)
 
 ![React](https://img.shields.io/badge/React-241B38?style=flat-square&logo=react&logoColor=C4B5FD)
 ![Node.js](https://img.shields.io/badge/Node.js-241B38?style=flat-square&logo=nodedotjs&logoColor=C4B5FD)
 ![Express](https://img.shields.io/badge/Express-241B38?style=flat-square&logo=express&logoColor=C4B5FD)
 ![MongoDB](https://img.shields.io/badge/MongoDB-241B38?style=flat-square&logo=mongodb&logoColor=C4B5FD)
-![Socket.io](https://img.shields.io/badge/Socket.io-241B38?style=flat-square&logo=socketdotio&logoColor=C4B5FD)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-241B38?style=flat-square&logo=socketdotio&logoColor=C4B5FD)
+![JWT](https://img.shields.io/badge/JWT-241B38?style=flat-square&logo=jsonwebtokens&logoColor=C4B5FD)
 
 ---
 
 ### 🛡️ Stamped
+
 **Work experience verification platform**
 
-A secure platform for verifying professional experience through Google OAuth, JWT authentication and UUID-based manager verification links.
+A secure platform designed to simplify professional work experience verification.
+
+- Google OAuth 2.0 and JWT-based authentication.
+- UUID-based verification links for managers.
+- Account-free manager verification and public verification workflows.
 
 ![React](https://img.shields.io/badge/React-241B38?style=flat-square&logo=react&logoColor=C4B5FD)
 ![Node.js](https://img.shields.io/badge/Node.js-241B38?style=flat-square&logo=nodedotjs&logoColor=C4B5FD)
+![Express](https://img.shields.io/badge/Express-241B38?style=flat-square&logo=express&logoColor=C4B5FD)
 ![MongoDB](https://img.shields.io/badge/MongoDB-241B38?style=flat-square&logo=mongodb&logoColor=C4B5FD)
 ![OAuth](https://img.shields.io/badge/OAuth_2.0-241B38?style=flat-square&logo=google&logoColor=C4B5FD)
 ![JWT](https://img.shields.io/badge/JWT-241B38?style=flat-square&logo=jsonwebtokens&logoColor=C4B5FD)
@@ -81,7 +102,7 @@ A secure platform for verifying professional experience through Google OAuth, JW
 
 <!-- ==================== TECH STACK ==================== -->
 
-## 🛠 Tech Arsenal
+## 🛠️ Tech Arsenal
 
 > Technologies I use to build, scale and ship software.
 
@@ -111,6 +132,14 @@ A secure platform for verifying professional experience through Google OAuth, JW
 
 ---
 
+<!-- ==================== ACHIEVEMENTS ==================== -->
+
+## 🏆 Achievements
+
+- Amazon ML Challenge — Team ranked among the top 1500.
+
+---
+
 <!-- ==================== CONTRIBUTIONS ==================== -->
 
 ## 📊 Contribution Landscape
@@ -125,3 +154,14 @@ A secure platform for verifying professional experience through Google OAuth, JW
 
 ---
 
+<!-- ==================== FOOTER ==================== -->
+
+<div align="center">
+
+<h3>Build. Debug. Deploy. Repeat.</h3>
+
+<p>Always learning. Always building.</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:241044,100:8B5CF6&height=120&section=footer" alt="Footer" />
+
+</div>
