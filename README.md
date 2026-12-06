@@ -24,9 +24,7 @@
   <img src="https://img.shields.io/badge/GitHub-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
-<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=adityash-008&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
